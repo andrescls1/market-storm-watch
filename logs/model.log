@@ -1,7 +1,7 @@
 Out-of-sample 1925-01-01 to 2024-11-01 (months not already in a bear market)
                          n    auc  brier  watch_share  hit_rate_when_watch  hit_rate_otherwise  brier_skill_vs_base
 Base rate            988.0  0.533  0.141        0.000                  NaN               0.158                0.000
-Causal watch model   988.0  0.462  0.222        0.422                0.134               0.175               -0.572
+Causal watch model   988.0  0.462  0.222        0.422                0.134               0.175               -0.571
 No-earnings variant  988.0  0.493  0.205        0.276                0.114               0.175               -0.454
 CAPE only            988.0  0.618  0.151        0.206                0.201               0.147               -0.073
 
@@ -10,9 +10,9 @@ Calibration — causal watch model:
 bin                               
 (0.0, 0.1]  237      0.038   0.186
 (0.1, 0.2]  117      0.144   0.085
-(0.2, 0.3]  135      0.252   0.156
-(0.3, 0.4]  163      0.350   0.233
-(0.4, 0.5]  120      0.441   0.225
+(0.2, 0.3]  136      0.252   0.154
+(0.3, 0.4]  164      0.351   0.232
+(0.4, 0.5]  118      0.441   0.229
 (0.5, 1.0]  216      0.653   0.074
 
 Bear markets — what the causal watch model said in the 24 months before each peak:
@@ -33,37 +33,37 @@ Bear markets — what the causal watch model said in the 24 months before each p
 2021-12    -20%              0.40   0.54       0.44               21.0
 
 Latest-fit standardized coefficients (log-odds per 1 std):
-trend_gap     -0.307
-calm_years    -0.290
-rate_level    -0.239
+trend_gap     -0.308
+calm_years    -0.291
+rate_level    -0.238
 eps_growth     0.092
-boom_3y        0.143
-inflation      0.226
+boom_3y        0.144
+inflation      0.227
 rate_chg_12    0.279
-log_cape       0.328
-vol_12         0.342
+log_cape       0.331
+vol_12         0.346
 
-Latest readings: {'Base rate': ('2026-11', 0.195), 'Causal watch model': ('2026-10', 0.392), 'No-earnings variant': ('2026-10', 0.248), 'CAPE only': ('2026-11', 0.274)}
+Latest readings: {'Base rate': ('2026-11', 0.195), 'Causal watch model': ('2026-11', 0.395), 'No-earnings variant': ('2026-11', 0.249), 'CAPE only': ('2026-11', 0.274)}
 
 WINDOW A: 1950-01-01 to 2024-11-01, n=805 months
                           n    auc  brier_skill  watch_share  hit_when_watch  hit_otherwise
 Base rate             805.0  0.356        0.000        0.000             NaN          0.108
-v1 causal model       805.0  0.547       -0.736        0.491           0.116          0.100
-v2 + spreads & curve  805.0  0.459       -1.031        0.424           0.103          0.112
+v1 causal model       805.0  0.548       -0.735        0.491           0.116          0.100
+v2 + spreads & curve  805.0  0.459       -1.030        0.424           0.103          0.112
 Curve only            805.0  0.382        0.041        0.022           0.000          0.111
 CAPE only             805.0  0.584       -0.136        0.205           0.127          0.103
 
 WINDOW B: 1970-01-01 to 2024-11-01, n=575 months
                                              n    auc  brier_skill  watch_share  hit_when_watch  hit_otherwise
 Base rate                                575.0  0.379        0.000        0.000             NaN          0.113
-v1 causal model                          575.0  0.603       -0.484        0.407           0.124          0.106
-v2 + spreads & curve                     575.0  0.554       -0.890        0.428           0.134          0.097
+v1 causal model                          575.0  0.604       -0.482        0.407           0.124          0.106
+v2 + spreads & curve                     575.0  0.554       -0.888        0.428           0.134          0.097
 v2 + spreads, curve & credit             575.0  0.588       -0.946        0.383           0.150          0.090
 v2 core: credit, curve, valuation, boom  575.0  0.682        0.033        0.209           0.233          0.081
 v2 core, heavy regularization            575.0  0.709        0.154        0.049           0.464          0.095
 Curve only                               575.0  0.335       -0.024        0.019           0.000          0.115
 Credit only                              575.0  0.648       -0.008        0.057           0.000          0.120
-CAPE only                                575.0  0.649       -0.109        0.122           0.243          0.095
+CAPE only                                575.0  0.650       -0.109        0.122           0.243          0.095
 
 Episodes, v2 full (window B):
     peak decline  avg_p_24m_before  max_p  p_at_peak  watch_lead_months
@@ -80,4 +80,4 @@ Episodes, v2 core (window B):
 2000-08    -44%              0.43   0.69       0.69               24.0
 2007-10    -51%              0.50   0.65       0.37               24.0
 2021-12    -20%              0.27   0.39       0.33               11.0
-snapshot: {"run_date": "2026-11-27", "watch_prob": 0.026546509287387294, "watch_asof": "2026-10", "alt_prob": 0.007276714075992118, "v1_prob": 0.3924107047879982, "v1_asof": "2026-10", "base_rate": 0.19517388218594747, "stress": 0.6354135457889356, "stress_asof": "2026-11-26", "pct_BAA10Y": 0.13, "pct_VIXCLS": 0.869, "pct_T10Y3M": 0.748, "pct_NFCI": 0.611, "pct_SP500": 0.818}
+snapshot: {"run_date": "2026-12-01", "watch_prob": 0.02645528359122424, "watch_asof": "2026-10", "alt_prob": 0.007215031233664887, "v1_prob": 0.3947243374798392, "v1_asof": "2026-11", "base_rate": 0.19517388218594747, "stress": 0.5920841691032828, "stress_asof": "2026-11-30", "pct_BAA10Y": 0.097, "pct_VIXCLS": 0.788, "pct_T10Y3M": 0.71, "pct_NFCI": 0.611, "pct_SP500": 0.773}
