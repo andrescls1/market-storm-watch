@@ -3,20 +3,20 @@ ok   cpi_us.csv
 ok   us10y_monthly.csv
 /home/runner/work/market-storm-watch/market-storm-watch/fetch_data.py:93: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
   return parse_shiller_ie(pd.read_excel(io.BytesIO(r.content), sheet_name="Data", header=None))
-ok   shiller_ie.csv  prices to 2026-11-01, earnings to 2026-09-01
+ok   shiller_ie.csv  prices to 2026-12-01, earnings to 2026-09-01
 FRED access: API key
 ok   QUSPAM770A     1947-10-01 -> 2026-01-01  n=314
 ok   BAA            1919-01-01 -> 2026-11-01  n=1295
 ok   AAA            1919-01-01 -> 2026-11-01  n=1295
-ok   BAA10Y         1986-01-02 -> 2026-12-01  n=10228
-ok   BAMLH0A0HYM2   2023-12-04 -> 2026-12-01  n=785
-ok   VIXCLS         1990-01-02 -> 2026-12-01  n=9329
+ok   BAA10Y         1986-01-02 -> 2026-12-02  n=10229
+ok   BAMLH0A0HYM2   2023-12-05 -> 2026-12-03  n=786
+ok   VIXCLS         1990-01-02 -> 2026-12-03  n=9331
 ok   NFCI           1971-01-08 -> 2026-11-27  n=2917
 ok   TB3MS          1934-01-01 -> 2026-11-01  n=1115
 ok   GS10           1953-04-01 -> 2026-11-01  n=884
-ok   T10Y3M         1982-01-04 -> 2026-12-02  n=11231
+ok   T10Y3M         1982-01-04 -> 2026-12-03  n=11232
 ok   FEDFUNDS       1954-07-01 -> 2026-11-01  n=869
 ok   CPIAUCNS       1913-01-01 -> 2026-10-01  n=1365
-ok   SP500          2016-12-05 -> 2026-12-02  n=2512
+ok   SP500          2016-12-05 -> 2026-12-03  n=2513
 
 0 failures: []
