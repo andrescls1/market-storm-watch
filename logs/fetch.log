@@ -5,16 +5,16 @@ ok   us10y_monthly.csv
   return parse_shiller_ie(pd.read_excel(io.BytesIO(r.content), sheet_name="Data", header=None))
 ok   shiller_ie.csv  prices to 2026-12-01, earnings to 2026-09-01
 FRED access: API key
-ok   QUSPAM770A     1947-10-01 -> 2026-01-01  n=314
+ok   QUSPAM770A     1947-10-01 -> 2026-04-01  n=315
 ok   BAA            1919-01-01 -> 2026-11-01  n=1295
 ok   AAA            1919-01-01 -> 2026-11-01  n=1295
-ok   BAA10Y         1986-01-02 -> 2026-12-02  n=10229
-ok   BAMLH0A0HYM2   2023-12-05 -> 2026-12-03  n=786
-ok   VIXCLS         1990-01-02 -> 2026-12-03  n=9331
+ok   BAA10Y         1986-01-02 -> 2026-12-03  n=10230
+ok   BAMLH0A0HYM2   2023-12-08 -> 2026-12-04  n=784
+ok   VIXCLS         1990-01-02 -> 2026-12-04  n=9332
 ok   NFCI           1971-01-08 -> 2026-11-27  n=2917
 ok   TB3MS          1934-01-01 -> 2026-11-01  n=1115
 ok   GS10           1953-04-01 -> 2026-11-01  n=884
-ok   T10Y3M         1982-01-04 -> 2026-12-03  n=11232
+ok   T10Y3M         1982-01-04 -> 2026-12-07  n=11234
 ok   FEDFUNDS       1954-07-01 -> 2026-11-01  n=869
 ok   CPIAUCNS       1913-01-01 -> 2026-10-01  n=1365
 ok   SP500          2016-12-05 -> 2026-12-03  n=2513
