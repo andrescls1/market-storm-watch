@@ -1,6 +1,6 @@
-FAIL shiller_sp500.csv: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/datasets/s-and-p-500/main/data/data.csv
+ok   shiller_sp500.csv
 ok   cpi_us.csv
-FAIL us10y_monthly.csv: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/datasets/bond-yields-us-10y/main/data/monthly.csv
+ok   us10y_monthly.csv
 /home/runner/work/market-storm-watch/market-storm-watch/fetch_data.py:93: Pandas4Warning: The xlrd engine is deprecated and will be removed in a future version. Use the calamine engine instead, by setting engine='calamine'.
   return parse_shiller_ie(pd.read_excel(io.BytesIO(r.content), sheet_name="Data", header=None))
 ok   shiller_ie.csv  prices to 2026-12-01, earnings to 2026-09-01
@@ -9,8 +9,8 @@ ok   QUSPAM770A     1947-10-01 -> 2026-04-01  n=315
 ok   BAA            1919-01-01 -> 2026-11-01  n=1295
 ok   AAA            1919-01-01 -> 2026-11-01  n=1295
 ok   BAA10Y         1986-01-02 -> 2026-12-23  n=10244
-ok   BAMLH0A0HYM2   2023-12-26 -> 2026-12-23  n=786
-ok   VIXCLS         1990-01-02 -> 2026-12-23  n=9345
+ok   BAMLH0A0HYM2   2023-12-29 -> 2026-12-24  n=784
+ok   VIXCLS         1990-01-02 -> 2026-12-24  n=9346
 ok   NFCI           1971-01-08 -> 2026-12-18  n=2920
 ok   TB3MS          1934-01-01 -> 2026-11-01  n=1115
 ok   GS10           1953-04-01 -> 2026-11-01  n=884
@@ -19,4 +19,4 @@ ok   FEDFUNDS       1954-07-01 -> 2026-11-01  n=869
 ok   CPIAUCNS       1913-01-01 -> 2026-11-01  n=1366
 ok   SP500          2016-12-27 -> 2026-12-23  n=2512
 
-2 failures: ['shiller_sp500.csv', 'us10y_monthly.csv']
+0 failures: []
